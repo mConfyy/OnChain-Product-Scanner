@@ -26,7 +26,7 @@ The architecture follows a **client–server model** with a modular, cloud-based
 
 - **Framework:** Node.js (Express.js)  
 - **Programming Language:** JavaScript / TypeScript  
-- **Hosting:** Google Cloud Run or AWS Lambda (for serverless scalability)  
+- **Hosting:** AWS Lambda (for serverless scalability)  
 - **Authentication:** Firebase Authentication (Google, Facebook, Apple, Email)  
 - **AI Engine:** TensorFlow Lite + Custom-trained models for:
   - Ingredient recognition
