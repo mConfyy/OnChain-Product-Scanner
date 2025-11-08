@@ -2,7 +2,7 @@
 
 ### Overview
 **OnSkin** is an AI-powered product scanner that helps users understand the ingredients in skincare and cosmetic products.  
-This document provides a technical overview of the system’s architecture — covering the **frontend**, **backend**, and **database stack**, how components communicate, and why the overall approach is **technically feasible and scalable**.
+This document provides a technical overview of the system’s architecture, covering the **frontend**, **backend**, and **database stack**, how components communicate, and why the overall approach is **technically feasible and scalable**.
 
 # System Architecture Diagram
 ![Onskin System Architecture Diagram](./OnSkin-SystemArchitecture.png)
