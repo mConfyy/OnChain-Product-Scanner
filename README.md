@@ -23,3 +23,16 @@ OnSkin is for anyone who cares about what goes on their skin, especially:
 - Anyone curious about what’s really inside their lotions, serums, and creams  
 
 If you’ve ever wondered, *“Is this product actually safe for me?”*, OnSkin gives you the answer instantly.
+
+###  Key Features:
+- **Ingredient Scanner:** Instantly checks over 15,000 ingredients for safety.  
+- **Face & Hair Analysis:** AI tools that help you understand your skin and hair needs.  
+- **AI Skin Helper:** Gives you personalized skincare tips.  
+- **Counterfeit Detection:** Spots fake products using AI image comparison.  
+- **Clean Beauty Recommendations:** Suggests safer, dermatologist-backed products.  
+
+###  Technologies: 
+- **AI & Machine Learning:** To understand ingredients and spot patterns.  
+- **Image Recognition:** For scanning and comparing product labels.  
+- **Mobile App Interface:** Designed for smooth, simple use on only apple devices. 
+- **Cloud Database:** Stores ingredient data verified by experts.  
