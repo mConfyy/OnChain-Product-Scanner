@@ -4,9 +4,9 @@
 **OnSkin** is an AI-powered product scanner that helps users understand the ingredients in skincare and cosmetic products.  
 This document provides a technical overview of the system’s architecture — covering the **frontend**, **backend**, and **database stack**, how components communicate, and why the overall approach is **technically feasible and scalable**.
 
-## System Architecture Diagram
+# System Architecture Diagram
+![Onskin System Architecture Diagram](./OnSkin-SystemArchitecture.png)
 
-  [ User Mobile App ] ⇄ [ API Gateway ] ⇄ [ Backend Services ] ⇄ [ Database + AI Engine ]
 
 The architecture follows a **client–server model** with a modular, cloud-based backend that supports scalability, rapid API integration, and machine learning processing.
 
@@ -37,3 +37,26 @@ The architecture follows a **client–server model** with a modular, cloud-based
 - **Primary Database:** Firebase Firestore (NoSQL)  
 - **Backup/Analytics:** PostgreSQL (for reporting and analytics)  
 - **Storage:** Google Cloud Storage for product and packaging images.  
+
+# How Each Component Communicates With Each Other: 
+1. The user scans a product via the **mobile app**.  
+2. The image is sent securely to the **backend API**.  
+3. The backend routes the request to:
+   
+   -The **AI analysis service** (for ingredient or counterfeit detection)
+   
+   -The **database** (for product and ingredient lookup)
+4. Results are sent back to the mobile client via **JSON response**.  
+5. The client displays the ingredient report, risk ratings, and recommendations.
+
+# Why This Architecture Works:
+
+1. **Scalability:**  
+   Using Firebase + serverless backend allows easy scaling with user growth.
+
+2. **Cross-Platform Reach:**  
+   Flutter ensures consistent experience on Android and iOS with a single codebase.
+
+3. **Performance & Cost Efficiency:**  
+   Serverless APIs and lightweight AI models reduce hosting costs and latency.
+
