@@ -34,5 +34,5 @@ If you’ve ever wondered, *“Is this product actually safe for me?”*, OnSkin
 ###  Technologies: 
 - **AI & Machine Learning:** To understand ingredients and spot patterns.  
 - **Image Recognition:** For scanning and comparing product labels.  
-- **Mobile App Interface:** Designed for smooth, simple use on only apple devices. 
+- **Mobile App Interface:** Designed for smooth, simple use on all devices. 
 - **Cloud Database:** Stores ingredient data verified by experts.  
